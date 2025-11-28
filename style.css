@@ -1,0 +1,144 @@
+/* Font & Global */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Montserrat:wght@600&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #E9FBFF; /* aqua soft */
+    color: #044B5A;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #5ED4E8; /* aqua vivid */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 26px;
+    color: #032F3A;
+}
+
+.navbar ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #054A57;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #022E36;
+    padding-bottom: 3px;
+    border-bottom: 2px solid #022E36;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+    background: linear-gradient(135deg, #A8F0FF, #6FD7E3);
+    color: #033B48;
+    box-shadow: inset 0 0 20px rgba(0,0,0,0.1);
+}
+
+.hero h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+/* SECTION */
+.section {
+    padding: 60px 12%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 30px;
+    font-family: 'Montserrat', sans-serif;
+    margin-bottom: 20px;
+    color: #033B48;
+}
+
+.section-text {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* HOBI */
+.hobi-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+    font-size: 17px;
+    line-height: 2;
+}
+
+/* FOTO */
+.foto-wrapper {
+    display: flex;
+    justify-content: center;
+}
+
+.foto {
+    width: 240px;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 4px solid #7FE8F5;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+.foto-caption {
+    margin-top: 10px;
+    font-size: 14px;
+    font-style: italic;
+    color: #045562;
+}
+
+/* KONTAK */
+.kontak-box {
+    background: #C8F7FF;
+    padding: 22px 25px;
+    border-radius: 15px;
+    display: inline-block;
+    color: #033B48;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.kontak-box a {
+    color: #027081;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.kontak-box a:hover {
+    text-decoration: underline;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: #5ED4E8;
+    color: #033B48;
+    margin-top: 40px;
+}
